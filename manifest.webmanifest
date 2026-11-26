@@ -1,0 +1,17 @@
+{
+  "name": "Jejak Kebaikan Kampung V3.5 — Kisah Al-Muttaqin",
+  "short_name": "Jejak Kampung",
+  "description": "Seri Game #1 resmi Majelis Ta'lim Al Muttaqin (V3.5): 4 Level Misi 3D, Peta Kampung 6 Lokasi, 4 Lencana Rub el Hizb, Studio Hijaiyah 28 Huruf, dan Piagam Juara.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8F4E6",
+  "theme_color": "#185B43",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
