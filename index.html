@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#241B15" />
+  <meta name="theme-color" content="#185B43" />
   <meta name="description" content="Jejak Kebaikan Kampung — Kisah Al-Muttaqin V3 (Full 3D HD). Game edukasi ramah anak resmi Majelis Ta'lim Al Muttaqin dengan 37 aset 3D, Peta Kampung Interaktif, 4 Level Misi, Studio 28 Huruf Hijaiyah Kak Zahra, dan Piagam Juara Siap Cetak." />
   <title>Jejak Kebaikan Kampung V3.5 — Kisah Al-Muttaqin (Seri Game #1)</title>
   <link rel="manifest" href="manifest.webmanifest" />
@@ -1117,302 +1117,119 @@
   <meta name="twitter:title" content="Game Jejak Kisah Kampung Al-Muttaqin (Seri 1)" />
   <meta name="twitter:description" content="Selesaikan 15 misi kebaikan bersama Al Qosam & Kak Zahra menjelajahi Kampung Al-Muttaqin." />
 
-  <!-- SUPER PROMPT V2.0 RADICAL THEME (V1) -->
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <style id="am-radical-v3-theme">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <style id="v3-core-art-direction">
 
-/* === UNIFIED ZERO-CONFLICT 4-GAME SWITCHER === */
-.am-sw-root { position: fixed; left: 14px; bottom: 14px; z-index: 9980; font-family: inherit; }
-.am-sw-pill {
-  display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px;
-  border-radius: 999px; cursor: pointer; font-weight: 800; font-size: 12.5px;
-  letter-spacing: .02em; transition: transform .18s cubic-bezier(.34,1.56,.64,1), box-shadow .18s ease;
-  -webkit-tap-highlight-color: transparent;
-}
-.am-sw-pill:hover { transform: translateY(-2px); }
-.am-sw-pill:active { transform: translateY(2px); }
-.am-sw-pill-ico { font-size: 15px; line-height: 1; }
-.am-sw-backdrop {
-  position: fixed; inset: 0; background: rgba(10, 14, 20, .52);
-  backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); z-index: 9981;
-}
-.am-sw-drawer {
-  position: fixed; left: 14px; bottom: 64px; width: min(360px, calc(100vw - 28px));
-  max-height: calc(100vh - 96px); overflow-y: auto; z-index: 9982;
-  border-radius: 22px; padding: 16px;
-  animation: amSwPop .22s cubic-bezier(.22,1,.36,1);
-}
-@keyframes amSwPop { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.am-sw-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
-.am-sw-kicker { font-size: 10px; font-weight: 800; letter-spacing: .14em; opacity: .72; text-transform: uppercase; }
-.am-sw-title { font-size: 16px; font-weight: 900; line-height: 1.2; margin-top: 2px; }
-.am-sw-close {
-  width: 32px; height: 32px; border-radius: 999px; border: none; cursor: pointer;
-  font-weight: 900; font-size: 14px; display: grid; place-items: center;
-}
-.am-sw-list { display: grid; gap: 8px; }
-.am-sw-item {
-  display: flex; align-items: center; gap: 10px; padding: 10px 12px;
-  border-radius: 14px; text-decoration: none; transition: transform .15s ease, background .15s ease;
-}
-.am-sw-item:hover { transform: translateX(3px); }
-.am-sw-ico { font-size: 20px; width: 32px; text-align: center; flex-shrink: 0; }
-.am-sw-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.am-sw-meta strong { font-size: 13px; line-height: 1.25; }
-.am-sw-meta small { font-size: 11px; opacity: .76; margin-top: 1px; }
-.am-sw-now, .am-sw-go {
-  font-size: 10px; font-weight: 900; padding: 4px 8px; border-radius: 999px;
-  white-space: nowrap; letter-spacing: .04em;
-}
-.am-sw-foot {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding-top: 10px;
-}
-.am-sw-portal {
-  text-align: center; text-decoration: none; font-size: 11.5px; font-weight: 800;
-  padding: 8px 10px; border-radius: 11px; transition: transform .15s ease;
-}
-.am-sw-portal:hover { transform: translateY(-1px); }
-@media (max-width: 520px) {
-  .am-sw-root { left: 10px; bottom: 10px; }
-  .am-sw-pill { padding: 7px 11px; font-size: 11.5px; }
-}
-
-/* ============================================================================
-   GAME V1 RADICAL V3: TEATER BUKU DONGENG POP-UP KERTAS HANGAT
-   DNA: Warm Artisanal Storybook Parchment × Walnut Ink × Antique Brass × Terracotta
-   ============================================================================ */
+/* === V3 CORE OVERHAUL: ILLUSTRATED PICTURE-BOOK THEATER (JEJAK KEBAIKAN) === */
 :root {
-  --green: #244C3B !important;
-  --green-deep: #183428 !important;
-  --green-bright: #2F684F !important;
-  --green-soft: #EAEFE8 !important;
-  --cream: #F6EFE0 !important;
-  --cream-warm: #EDE2CC !important;
-  --card: #FFFBF2 !important;
-  --gold: #C6861C !important;
-  --gold-sand: #D49B38 !important;
-  --gold-soft: #FBF0D6 !important;
-  --ink: #241B15 !important;
-  --muted: #66584C !important;
-  --danger: #B94432 !important;
-  --border: #D9C9AD !important;
-  --storybook-red: #B84534;
-  --storybook-ink: #241B15;
+  --green: #2D6A4F !important;
+  --green-deep: #1B4332 !important;
+  --green-bright: #40916C !important;
+  --green-soft: #E9F5EE !important;
+  --cream: #FCF5E8 !important;
+  --cream-warm: #F3E5CE !important;
+  --card: #FFFBF4 !important;
+  --gold: #D99216 !important;
+  --gold-sand: #C98212 !important;
+  --gold-soft: #FEF3D1 !important;
+  --pink: #B84A5E !important;
+  --pink-soft: #FBE9ED !important;
+  --ink: #2C1A22 !important;
+  --muted: #6B535D !important;
+  --border: #D9C5AD !important;
 }
-
 body {
-  font-family: 'Plus Jakarta Sans', 'Nunito', sans-serif !important;
-  color: #241B15 !important;
-  background-color: #F4ECDA !important;
+  font-family: 'Nunito', system-ui, sans-serif !important;
+  background-color: #FCF5E8 !important;
   background-image:
-    radial-gradient(rgba(128, 92, 48, 0.11) 1px, transparent 1px),
-    radial-gradient(circle at 12% 8%, rgba(214, 155, 56, 0.16), transparent 44%),
-    radial-gradient(circle at 88% 18%, rgba(184, 69, 52, 0.08), transparent 42%),
-    linear-gradient(180deg, #F7F0E0 0%, #EFE4CE 100%) !important;
-  background-size: 22px 22px, 100% 100%, 100% 100%, 100% 100% !important;
-  background-attachment: fixed;
+    radial-gradient(circle at 18% 8%, rgba(217, 146, 22, 0.12) 0%, transparent 42%),
+    radial-gradient(circle at 86% 85%, rgba(184, 74, 94, 0.10) 0%, transparent 45%) !important;
+  color: #2C1A22 !important;
 }
-
-h1, h2, h3, .font-head, .hero-h1, .brand-title, .section-h2, .complete-heading {
+h1, h2, h3, .font-head, .brand-title, .sec-title, .hero-h1 {
   font-family: 'Fraunces', Georgia, serif !important;
-  letter-spacing: -0.02em !important;
+  letter-spacing: -0.02em;
 }
-
-.app-wrap {
-  max-width: 1120px !important;
-  position: relative;
-}
-
-/* Stitched Linen Storybook Header Ribbon */
 .topbar {
-  background: #FFFBF2 !important;
-  border: 2px solid #241B15 !important;
+  background: #FFFBF4 !important;
+  border: 1.5px solid #D9C5AD !important;
+  border-bottom: 4px solid #B84A5E !important;
   border-radius: 18px !important;
-  box-shadow: 0 5px 0 rgba(36, 27, 21, 0.14), inset 0 0 0 3px #FFFBF2, inset 0 0 0 4px rgba(198, 134, 28, 0.35) !important;
-  padding: 10px 16px !important;
-  margin-bottom: 14px !important;
+  box-shadow: 0 10px 26px rgba(44, 26, 34, 0.08) !important;
 }
-.brand-logo {
-  border-radius: 12px !important;
-  border: 2px solid #C6861C !important;
-  background: #FFF8E7 !important;
-  padding: 2px;
+.brand-title { color: #2C1A22 !important; font-weight: 800 !important; }
+.seed-pill {
+  background: linear-gradient(135deg, #FEF3D1, #FDE29B) !important;
+  border: 1.5px solid #D99216 !important;
+  color: #4D2E05 !important;
 }
-.brand-title {
-  color: #241B15 !important;
-  font-weight: 900 !important;
-  font-size: 1.12rem !important;
-}
-.brand-sub {
-  color: #8A5A19 !important;
-  font-weight: 700 !important;
-  letter-spacing: 0.04em !important;
-  text-transform: uppercase;
-  font-size: 0.68rem !important;
-}
-
-/* Brass Bookmark HUD Pills */
-.seed-pill, .hud-btn, .pill-btn {
-  background: #FBF4E4 !important;
-  color: #241B15 !important;
-  border: 1.8px solid #241B15 !important;
+.hud-btn, .nav-tab {
+  background: #FFFBF4 !important;
+  color: #2C1A22 !important;
+  border: 1.5px solid #D9C5AD !important;
   border-radius: 999px !important;
-  box-shadow: 0 3px 0 #241B15 !important;
   font-weight: 800 !important;
-  transition: transform .14s ease, box-shadow .14s ease, background .14s ease !important;
+  transition: all 0.2s ease !important;
 }
-.seed-pill:hover, .hud-btn:hover {
-  transform: translateY(-1px) !important;
-  background: #FBF0D6 !important;
-}
-.seed-pill:active, .hud-btn:active {
-  transform: translateY(2px) !important;
-  box-shadow: 0 1px 0 #241B15 !important;
-}
-
-/* Physical Folded-Paper Index Bookmark Tabs */
-.nav-tabs {
-  background: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-  gap: 8px !important;
-  padding: 4px 2px 10px !important;
-}
-.nav-tab {
-  background: #EDE1C9 !important;
-  color: #4F3E30 !important;
-  border: 2px solid #241B15 !important;
-  border-radius: 14px 14px 6px 6px !important;
-  box-shadow: 0 4px 0 rgba(36, 27, 21, 0.16) !important;
-  font-family: 'Fraunces', Georgia, serif !important;
-  font-weight: 800 !important;
-  padding: 10px 16px !important;
-  transition: transform .16s ease, background .16s ease, color .16s ease !important;
-}
-.nav-tab:hover {
-  background: #F7ECDA !important;
-  transform: translateY(-2px) !important;
+.hud-btn:hover, .nav-tab:hover {
+  border-color: #B84A5E !important;
+  color: #B84A5E !important;
+  transform: translateY(-1px);
 }
 .nav-tab.active {
-  background: #B84534 !important;
-  color: #FFFBF2 !important;
-  border-color: #241B15 !important;
-  box-shadow: 0 4px 0 #241B15 !important;
-  transform: translateY(-2px) !important;
+  background: #2C1A22 !important;
+  color: #FCF5E8 !important;
+  border-color: #2C1A22 !important;
+  box-shadow: 0 6px 14px rgba(44, 26, 34, 0.22) !important;
 }
-
-/* Pop-Up Storybook Theatre Hero */
+.card, .level-card, .modal-card, .modal-box {
+  background: #FFFBF4 !important;
+  border: 1.5px solid #DFCBB2 !important;
+  border-radius: 22px !important;
+  box-shadow: 0 12px 30px rgba(44, 26, 34, 0.07), inset 0 0 0 4px rgba(252, 245, 232, 0.85) !important;
+}
+.level-card {
+  transition: transform 0.25s cubic-bezier(.2,.8,.2,1), box-shadow 0.25s ease !important;
+}
+.level-card:hover {
+  transform: translateY(-6px) rotate(-0.4deg) !important;
+  box-shadow: 0 20px 38px rgba(44, 26, 34, 0.14), inset 0 0 0 4px #FBE9ED !important;
+  border-color: #B84A5E !important;
+}
 .hero {
+  border: 2px solid #D9C5AD !important;
   border-radius: 26px !important;
-  border: 2.5px solid #241B15 !important;
-  box-shadow: 0 10px 0 rgba(36, 27, 21, 0.16), 0 22px 42px rgba(36, 27, 21, 0.14) !important;
-  overflow: hidden !important;
-  position: relative;
-}
-.hero-scrim {
-  background: linear-gradient(105deg, rgba(24, 17, 12, 0.88) 0%, rgba(36, 27, 21, 0.62) 52%, rgba(24, 52, 40, 0.25) 100%) !important;
+  box-shadow: 0 20px 44px rgba(44, 26, 34, 0.16) !important;
 }
 .hero-kicker {
-  background: #FBF0D6 !important;
-  color: #7A4B0C !important;
-  border: 1.5px solid #241B15 !important;
-  font-family: 'Plus Jakarta Sans', sans-serif !important;
-  font-weight: 800 !important;
-  letter-spacing: 0.08em !important;
-  text-transform: uppercase !important;
-  box-shadow: 0 3px 0 #241B15 !important;
+  background: rgba(184, 74, 94, 0.92) !important;
+  color: #FFFBF4 !important;
+  border-radius: 999px !important;
 }
-.hero-h1 {
-  color: #FFFBF2 !important;
-  text-shadow: 0 3px 0 rgba(24, 17, 12, 0.55) !important;
-  line-height: 1.08 !important;
-}
-.hero-p {
-  color: rgba(255, 251, 242, 0.92) !important;
-}
-
-/* Illustrated Story-Plate Cards */
-.card, .char-card, .badge-card, .mission-card, .bin-card, .arena-pause-card {
-  background: #FFFBF2 !important;
-  border: 2px solid #241B15 !important;
-  border-radius: 20px !important;
-  box-shadow: 0 6px 0 rgba(36, 27, 21, 0.12) !important;
-}
-.card {
-  position: relative;
-}
-.char-card:hover, .badge-card:hover, .bin-card:hover {
-  transform: translateY(-3px) !important;
-  box-shadow: 0 9px 0 rgba(36, 27, 21, 0.16) !important;
-}
-
-/* Letterpress Tactile Buttons */
 .btn {
-  border-radius: 14px !important;
-  border: 2px solid #241B15 !important;
-  box-shadow: 0 4px 0 #241B15 !important;
+  border-radius: 999px !important;
   font-weight: 800 !important;
-  transition: transform .13s ease, box-shadow .13s ease, filter .13s ease !important;
+  transition: transform 0.16s ease, box-shadow 0.16s ease !important;
 }
-.btn:hover { transform: translateY(-2px) !important; box-shadow: 0 6px 0 #241B15 !important; }
-.btn:active { transform: translateY(3px) !important; box-shadow: 0 1px 0 #241B15 !important; }
-.btn-green { background: #244C3B !important; color: #FFFBF2 !important; }
-.btn-gold { background: #D89422 !important; color: #241B15 !important; }
-.btn-soft, .btn-outline, .btn-ghost { background: #F5E9D3 !important; color: #241B15 !important; }
-
-/* Storybook Arena Stage & Hijaiyah Tiles */
-.arena-stage {
-  border: 2.5px solid #241B15 !important;
-  border-radius: 24px !important;
-  box-shadow: 0 8px 0 rgba(36, 27, 21, 0.16) !important;
+.btn-green {
+  background: linear-gradient(135deg, #2D6A4F, #1B4332) !important;
+  color: #FFFBF4 !important;
+  box-shadow: 0 6px 16px rgba(27, 67, 50, 0.28) !important;
 }
-.h-tile {
-  background: #FFFBF2 !important;
-  border: 2px solid #241B15 !important;
-  border-radius: 16px !important;
-  box-shadow: 0 4px 0 rgba(36, 27, 21, 0.15) !important;
+.btn-gold {
+  background: linear-gradient(135deg, #F0B429, #D99216) !important;
+  color: #2C1A22 !important;
+  box-shadow: 0 6px 16px rgba(217, 146, 22, 0.30) !important;
 }
-.h-tile.active, .h-tile:hover {
-  background: #FBF0D6 !important;
-  border-color: #B84534 !important;
-  transform: translateY(-2px) !important;
+.btn:hover { transform: translateY(-2px) !important; }
+.badge-toast {
+  background: #2C1A22 !important;
+  color: #FEF3D1 !important;
+  border: 2px solid #D99216 !important;
+  font-family: 'Fraunces', serif !important;
 }
-
-/* Storybook Footer */
-.footer {
-  background: #241B15 !important;
-  color: #F6EFE0 !important;
-  border: 2px solid #C6861C !important;
-  border-radius: 22px !important;
-  box-shadow: 0 8px 0 rgba(36, 27, 21, 0.18) !important;
-}
-.eco-chip {
-  background: rgba(255, 251, 242, 0.10) !important;
-  border: 1px solid rgba(212, 155, 56, 0.4) !important;
-  color: #F6EFE0 !important;
-}
-.eco-chip.on {
-  background: #C6861C !important;
-  color: #241B15 !important;
-  border-color: #FFFBF2 !important;
-}
-
-/* V1 Switcher Theme: Brass Bookmark */
-.am-sw-v1 .am-sw-pill {
-  background: #B84534; color: #FFFBF2; border: 2px solid #241B15;
-  box-shadow: 0 4px 0 #241B15, 0 10px 20px rgba(36,27,21,.22);
-}
-.am-sw-v1 .am-sw-drawer {
-  background: #FFFBF2; color: #241B15; border: 2.5px solid #241B15;
-  box-shadow: 0 10px 0 rgba(36,27,21,.2), 0 24px 50px rgba(36,27,21,.3);
-}
-.am-sw-v1 .am-sw-close { background: #EDE2CC; color: #241B15; border: 1.5px solid #241B15; }
-.am-sw-v1 .am-sw-item { background: #F7EFE0; color: #241B15; border: 1.5px solid #D9C9AD; }
-.am-sw-v1 .am-sw-item.is-current { background: #FBF0D6; border-color: #B84534; }
-.am-sw-v1 .am-sw-now { background: #B84534; color: #FFFBF2; }
-.am-sw-v1 .am-sw-go { background: #244C3B; color: #FFFBF2; }
-.am-sw-v1 .am-sw-foot { border-top: 1.5px dashed #D9C9AD; }
-.am-sw-v1 .am-sw-portal { background: #241B15; color: #FBF0D6; }
 
   </style>
 </head>
@@ -2818,47 +2635,76 @@ h1, h2, h3, .font-head, .hero-h1, .brand-title, .section-h2, .complete-heading {
    title="Kembali ke Portal Al Muttaqin Kids">← Portal Kids</a>
 
 
-<!-- AM-RADICAL-V3-SWITCHER -->
-<div id="amSwRoot" class="am-sw-root am-sw-v1">
-  <button type="button" id="amSwToggle" class="am-sw-pill" aria-expanded="false" aria-controls="amSwDrawer" title="Pindah Seri Game Al-Muttaqin">
-    <span class="am-sw-pill-ico">📖</span>
-    <span class="am-sw-pill-txt">Rak Seri Game</span>
+<!-- === V3 DIEGETIC CARTRIDGE SWITCHER + TACTILE MICRO-AUDIO === -->
+<style>
+#amq-cartridge-v3 {
+  position: fixed; bottom:14px;right:14px; z-index: 99990;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+#amq-cart-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 999px;
+  background: #2C1A22; color: #FCF5E8; border: 2px solid #D99216;
+  box-shadow: 0 10px 24px rgba(44,26,34,0.28); cursor: pointer;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+  transition: transform 0.15s ease;
+}
+#amq-cart-btn:hover { transform: translateY(-2px); }
+#amq-cart-tray {
+  display: none; flex-direction: column; gap: 6px;
+  margin-bottom: 8px; padding: 10px; min-width: 190px;
+  background: #2C1A22; color: #FCF5E8; border: 2px solid #D99216;
+  border-radius: 16px; box-shadow: 0 10px 24px rgba(44,26,34,0.28);
+}
+#amq-cart-tray.open { display: flex; }
+#amq-cart-tray a {
+  display: block; padding: 8px 11px; border-radius: 10px;
+  color: #FCF5E8; text-decoration: none; font-size: 12px; font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.14); transition: background 0.15s ease;
+}
+#amq-cart-tray a:hover { background: rgba(255,255,255,0.12); }
+#amq-cart-tray .amq-portal-link {
+  margin-top: 4px; background: #D99216; color: #111; font-weight: 800; text-align: center; border: none;
+}
+</style>
+<div id="amq-cartridge-v3" aria-label="Pindah Kaset Game Al-Muttaqin">
+  <div id="amq-cart-tray" role="menu">
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" style="">Heartopia 3D</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" style="">3D Super Hub</a><a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" style="">Petualangan</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" style="border-color:#D99216;color:#D99216;font-weight:800;">Jejak Kebaikan • AKTIF</a>
+    <a class="amq-portal-link" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
+  </div>
+  <button id="amq-cart-btn" type="button" aria-expanded="false" onclick="var t=document.getElementById('amq-cart-tray');var o=t.classList.toggle('open');this.setAttribute('aria-expanded',o);">
+    <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#D99216;"></span>
+    KASET GAME
   </button>
-  <div id="amSwBackdrop" class="am-sw-backdrop" hidden></div>
-  <nav id="amSwDrawer" class="am-sw-drawer" aria-label="Seri Game Al-Muttaqin Kids" hidden>
-    <div class="am-sw-head">
-      <div>
-        <div class="am-sw-kicker">AL-MUTTAQIN KIDS ARCADE</div>
-        <div class="am-sw-title">4 Dunia Game Ramah Anak</div>
-      </div>
-      <button type="button" id="amSwClose" class="am-sw-close" aria-label="Tutup">✕</button>
-    </div>
-    <div class="am-sw-list">
-      <a class="am-sw-item is-current" href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" aria-current="page"><span class="am-sw-ico">📖</span><span class="am-sw-meta"><strong>Game #1 · Jejak Kebaikan</strong><small>Teater Kisah & Studio Hijaiyah</small></span><span class="am-sw-now">SEDANG MAIN</span></a><a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/"><span class="am-sw-ico">🧭</span><span class="am-sw-meta"><strong>Game #2 · Petualangan Kampung</strong><small>Peta Pramuka, 6 Klaster & Ujian</small></span><span class="am-sw-go">BUKA →</span></a><a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/"><span class="am-sw-ico">🕹️</span><span class="am-sw-meta"><strong>Game #3 · 3D Super Hub</strong><small>Open World, MOBA, Runner & Pop-It</small></span><span class="am-sw-go">BUKA →</span></a><a class="am-sw-item" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/"><span class="am-sw-ico">🏡</span><span class="am-sw-meta"><strong>Game #4 · Heartopia 3D</strong><small>Bangun Rumah, Mancing & Online</small></span><span class="am-sw-go">BUKA →</span></a>
-    </div>
-    <div class="am-sw-foot">
-      <a class="am-sw-portal" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">🧒 Portal Al-Muttaqin Kids</a>
-      <a class="am-sw-portal" href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/">🕌 Portal Keluarga</a>
-    </div>
-  </nav>
 </div>
 <script>
 (function(){
-  var btn = document.getElementById('amSwToggle');
-  var drawer = document.getElementById('amSwDrawer');
-  var back = document.getElementById('amSwBackdrop');
-  var closeBtn = document.getElementById('amSwClose');
-  if(!btn || !drawer || !back) return;
-  function setOpen(open){
-    drawer.hidden = !open;
-    back.hidden = !open;
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    drawer.classList.toggle('open', open);
+  var ctx = null;
+  var kind = "harp";
+  function playTap(){
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if(!AC) return;
+      if(!ctx) ctx = new AC();
+      if(ctx.state === 'suspended') ctx.resume();
+      var o = ctx.createOscillator();
+      var g = ctx.createGain();
+      var now = ctx.currentTime;
+      if(kind === 'wood'){ o.type='triangle'; o.frequency.setValueAtTime(520, now); o.frequency.exponentialRampToValueAtTime(240, now+0.045); }
+      else if(kind === 'synth'){ o.type='sine'; o.frequency.setValueAtTime(740, now); o.frequency.exponentialRampToValueAtTime(1120, now+0.055); }
+      else if(kind === 'paper'){ o.type='triangle'; o.frequency.setValueAtTime(340, now); o.frequency.exponentialRampToValueAtTime(180, now+0.04); }
+      else { o.type='sine'; o.frequency.setValueAtTime(587.3, now); o.frequency.exponentialRampToValueAtTime(880, now+0.07); }
+      g.gain.setValueAtTime(0.035, now);
+      g.gain.exponentialRampToValueAtTime(0.0008, now+0.075);
+      o.connect(g); g.connect(ctx.destination);
+      o.start(now); o.stop(now+0.08);
+    } catch(e){}
   }
-  btn.addEventListener('click', function(e){ e.stopPropagation(); setOpen(drawer.hidden); });
-  back.addEventListener('click', function(){ setOpen(false); });
-  if(closeBtn) closeBtn.addEventListener('click', function(){ setOpen(false); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !drawer.hidden) setOpen(false); });
+  document.addEventListener('click', function(e){
+    if(e.target && e.target.closest && e.target.closest('button, .btn, .hud-btn, .dock-btn, .tp-btn, .nav-tab, .q-tab')){
+      playTap();
+    }
+  }, true);
 })();
 </script>
 
