@@ -1087,7 +1087,35 @@
       body { background: #fff !important; }
       .card { border: none !important; box-shadow: none !important; }
     }
-  </style>
+  
+    /* === V3 DEEP OVERHAUL: STORYBOOK DIORAMA + FEVER x2 STREAK === */
+    body.v3-fever-on #arenaStage {
+      box-shadow: inset 0 0 0 4px #F59E0B, 0 0 36px rgba(245, 158, 11, 0.45) !important;
+      transition: box-shadow .25s ease;
+    }
+    .btn, .level-card, .mission-card {
+      border-bottom-width: 4px !important;
+      transition: transform .15s cubic-bezier(.34,1.56,.64,1) !important;
+    }
+    .btn:active { transform: translateY(2px) scale(0.96) !important; }
+    #v3-v1-fever {
+      position: fixed; top: 68px; left: 50%; transform: translateX(-50%); z-index: 9990;
+      background: linear-gradient(135deg, #F59E0B, #EA580C); color: #FFF;
+      padding: 7px 16px; border-radius: 999px; font-weight: 900; font-size: 13px;
+      border: 2px solid #FEF08A; box-shadow: 0 10px 24px rgba(234,88,12,0.45);
+      display: none; pointer-events: none;
+    }
+    .v3-float-pop {
+      position: fixed; z-index: 9995; pointer-events: none;
+      font-weight: 900; font-size: 20px; color: #10B981;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      animation: v3FloatUp .85s ease-out forwards;
+    }
+    @keyframes v3FloatUp {
+      0% { transform: translate(-50%, 0) scale(0.8); opacity: 1; }
+      100% { transform: translate(-50%, -68px) scale(1.25); opacity: 0; }
+    }
+    </style>
 
   <!-- SEO & Structured Data (Auto-Optimized) -->
   <meta name="robots" content="index, follow">
@@ -1116,122 +1144,6 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:title" content="Game Jejak Kisah Kampung Al-Muttaqin (Seri 1)" />
   <meta name="twitter:description" content="Selesaikan 15 misi kebaikan bersama Al Qosam & Kak Zahra menjelajahi Kampung Al-Muttaqin." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
-  <style id="v3-core-art-direction">
-
-/* === V3 CORE OVERHAUL: ILLUSTRATED PICTURE-BOOK THEATER (JEJAK KEBAIKAN) === */
-:root {
-  --green: #2D6A4F !important;
-  --green-deep: #1B4332 !important;
-  --green-bright: #40916C !important;
-  --green-soft: #E9F5EE !important;
-  --cream: #FCF5E8 !important;
-  --cream-warm: #F3E5CE !important;
-  --card: #FFFBF4 !important;
-  --gold: #D99216 !important;
-  --gold-sand: #C98212 !important;
-  --gold-soft: #FEF3D1 !important;
-  --pink: #B84A5E !important;
-  --pink-soft: #FBE9ED !important;
-  --ink: #2C1A22 !important;
-  --muted: #6B535D !important;
-  --border: #D9C5AD !important;
-}
-body {
-  font-family: 'Nunito', system-ui, sans-serif !important;
-  background-color: #FCF5E8 !important;
-  background-image:
-    radial-gradient(circle at 18% 8%, rgba(217, 146, 22, 0.12) 0%, transparent 42%),
-    radial-gradient(circle at 86% 85%, rgba(184, 74, 94, 0.10) 0%, transparent 45%) !important;
-  color: #2C1A22 !important;
-}
-h1, h2, h3, .font-head, .brand-title, .sec-title, .hero-h1 {
-  font-family: 'Fraunces', Georgia, serif !important;
-  letter-spacing: -0.02em;
-}
-.topbar {
-  background: #FFFBF4 !important;
-  border: 1.5px solid #D9C5AD !important;
-  border-bottom: 4px solid #B84A5E !important;
-  border-radius: 18px !important;
-  box-shadow: 0 10px 26px rgba(44, 26, 34, 0.08) !important;
-}
-.brand-title { color: #2C1A22 !important; font-weight: 800 !important; }
-.seed-pill {
-  background: linear-gradient(135deg, #FEF3D1, #FDE29B) !important;
-  border: 1.5px solid #D99216 !important;
-  color: #4D2E05 !important;
-}
-.hud-btn, .nav-tab {
-  background: #FFFBF4 !important;
-  color: #2C1A22 !important;
-  border: 1.5px solid #D9C5AD !important;
-  border-radius: 999px !important;
-  font-weight: 800 !important;
-  transition: all 0.2s ease !important;
-}
-.hud-btn:hover, .nav-tab:hover {
-  border-color: #B84A5E !important;
-  color: #B84A5E !important;
-  transform: translateY(-1px);
-}
-.nav-tab.active {
-  background: #2C1A22 !important;
-  color: #FCF5E8 !important;
-  border-color: #2C1A22 !important;
-  box-shadow: 0 6px 14px rgba(44, 26, 34, 0.22) !important;
-}
-.card, .level-card, .modal-card, .modal-box {
-  background: #FFFBF4 !important;
-  border: 1.5px solid #DFCBB2 !important;
-  border-radius: 22px !important;
-  box-shadow: 0 12px 30px rgba(44, 26, 34, 0.07), inset 0 0 0 4px rgba(252, 245, 232, 0.85) !important;
-}
-.level-card {
-  transition: transform 0.25s cubic-bezier(.2,.8,.2,1), box-shadow 0.25s ease !important;
-}
-.level-card:hover {
-  transform: translateY(-6px) rotate(-0.4deg) !important;
-  box-shadow: 0 20px 38px rgba(44, 26, 34, 0.14), inset 0 0 0 4px #FBE9ED !important;
-  border-color: #B84A5E !important;
-}
-.hero {
-  border: 2px solid #D9C5AD !important;
-  border-radius: 26px !important;
-  box-shadow: 0 20px 44px rgba(44, 26, 34, 0.16) !important;
-}
-.hero-kicker {
-  background: rgba(184, 74, 94, 0.92) !important;
-  color: #FFFBF4 !important;
-  border-radius: 999px !important;
-}
-.btn {
-  border-radius: 999px !important;
-  font-weight: 800 !important;
-  transition: transform 0.16s ease, box-shadow 0.16s ease !important;
-}
-.btn-green {
-  background: linear-gradient(135deg, #2D6A4F, #1B4332) !important;
-  color: #FFFBF4 !important;
-  box-shadow: 0 6px 16px rgba(27, 67, 50, 0.28) !important;
-}
-.btn-gold {
-  background: linear-gradient(135deg, #F0B429, #D99216) !important;
-  color: #2C1A22 !important;
-  box-shadow: 0 6px 16px rgba(217, 146, 22, 0.30) !important;
-}
-.btn:hover { transform: translateY(-2px) !important; }
-.badge-toast {
-  background: #2C1A22 !important;
-  color: #FEF3D1 !important;
-  border: 2px solid #D99216 !important;
-  font-family: 'Fraunces', serif !important;
-}
-
-  </style>
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
@@ -2635,78 +2547,66 @@ h1, h2, h3, .font-head, .brand-title, .sec-title, .hero-h1 {
    title="Kembali ke Portal Al Muttaqin Kids">← Portal Kids</a>
 
 
-<!-- === V3 DIEGETIC CARTRIDGE SWITCHER + TACTILE MICRO-AUDIO === -->
+    <div id="v3-v1-fever">🔥 FEVER KEBAIKAN (BONUS BENIH!)</div>
+    <script>
+    (function(){
+      function spawnPop(txt) {
+        var el = document.createElement('div');
+        el.className = 'v3-float-pop';
+        el.textContent = txt;
+        el.style.left = '50%'; el.style.top = '45%';
+        document.body.appendChild(el);
+        setTimeout(function(){ el.remove(); }, 880);
+      }
+      if (typeof window.submitSort === 'function') {
+        var origSub = window.submitSort;
+        window.submitSort = function() {
+          origSub.apply(this, arguments);
+          setTimeout(function(){
+            var curText = (document.getElementById('hudCombo') || {}).textContent || '';
+            var m = curText.match(/\d+/);
+            var c = m ? parseInt(m[0], 10) : 0;
+            var fp = document.getElementById('v3-v1-fever');
+            if (c >= 3) {
+              document.body.classList.add('v3-fever-on');
+              if (fp) { fp.style.display = 'block'; fp.textContent = '🔥 FEVER STREAK x' + c + ' (+2 BENIH!)'; }
+              spawnPop('🔥 STREAK x' + c);
+              if (typeof window.addSeeds === 'function') window.addSeeds(2);
+            } else {
+              document.body.classList.remove('v3-fever-on');
+              if (fp) fp.style.display = 'none';
+              if (c > 0) spawnPop('✨ Bagus!');
+            }
+          }, 40);
+        };
+      }
+    })();
+    </script>
+<!-- AL-MUTTAQIN ARCADE SWITCHER -->
 <style>
-#amq-cartridge-v3 {
-  position: fixed; bottom:14px;right:14px; z-index: 99990;
-  font-family: system-ui, -apple-system, sans-serif;
-}
-#amq-cart-btn {
-  display: inline-flex; align-items: center; gap: 7px;
-  padding: 8px 14px; border-radius: 999px;
-  background: #2C1A22; color: #FCF5E8; border: 2px solid #D99216;
-  box-shadow: 0 10px 24px rgba(44,26,34,0.28); cursor: pointer;
-  font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
-  transition: transform 0.15s ease;
-}
-#amq-cart-btn:hover { transform: translateY(-2px); }
-#amq-cart-tray {
-  display: none; flex-direction: column; gap: 6px;
-  margin-bottom: 8px; padding: 10px; min-width: 190px;
-  background: #2C1A22; color: #FCF5E8; border: 2px solid #D99216;
-  border-radius: 16px; box-shadow: 0 10px 24px rgba(44,26,34,0.28);
-}
-#amq-cart-tray.open { display: flex; }
-#amq-cart-tray a {
-  display: block; padding: 8px 11px; border-radius: 10px;
-  color: #FCF5E8; text-decoration: none; font-size: 12px; font-weight: 600;
-  border: 1px solid rgba(255,255,255,0.14); transition: background 0.15s ease;
-}
-#amq-cart-tray a:hover { background: rgba(255,255,255,0.12); }
-#amq-cart-tray .amq-portal-link {
-  margin-top: 4px; background: #D99216; color: #111; font-weight: 800; text-align: center; border: none;
-}
+#am-arc-dock{position:fixed;bottom:14px;left:14px;z-index:99999;font-family:'Plus Jakarta Sans','Nunito',system-ui,sans-serif;}
+#am-arc-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(20,33,27,0.88);color:#FDFBF5;border:2px solid rgba(246,200,76,0.65);font-size:11px;font-weight:800;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.28);backdrop-filter:blur(8px);transition:transform .15s;}
+#am-arc-btn:active{transform:scale(0.95);}
+#am-arc-menu{display:none;position:absolute;bottom:44px;left:0;width:230px;background:#14211B;border:2px solid #F6C84C;border-radius:16px;padding:8px;box-shadow:0 16px 40px rgba(0,0,0,0.45);}
+#am-arc-menu.open{display:block;}
+#am-arc-menu a{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;border-radius:10px;color:#F7F3E7;text-decoration:none;font-size:12px;font-weight:700;transition:background .15s;}
+#am-arc-menu a:hover{background:rgba(246,200,76,0.18);}
+#am-arc-menu a.cur{background:rgba(246,200,76,0.28);color:#FDE68A;}
+#am-arc-menu .sep{height:1px;background:rgba(255,255,255,0.12);margin:6px 4px;}
+@media(max-width:640px){#am-arc-dock{top:10px;left:10px;bottom:auto;}#am-arc-menu{top:40px;bottom:auto;}}
 </style>
-<div id="amq-cartridge-v3" aria-label="Pindah Kaset Game Al-Muttaqin">
-  <div id="amq-cart-tray" role="menu">
-    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" style="">Heartopia 3D</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" style="">3D Super Hub</a><a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" style="">Petualangan</a><a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" style="border-color:#D99216;color:#D99216;font-weight:800;">Jejak Kebaikan • AKTIF</a>
-    <a class="amq-portal-link" href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/">← Portal Kids</a>
+<div id="am-arc-dock">
+  <button id="am-arc-btn" type="button" onclick="document.getElementById('am-arc-menu').classList.toggle('open')">🎮 ARCADE</button>
+  <div id="am-arc-menu">
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" class=""><span>🏡 Heartopia 3D</span><span>V4</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" class=""><span>🚴 3D Super Hub</span><span>V3</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" class=""><span>🧭 Petualangan Kampung</span><span>V2</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" class="cur"><span>📖 Jejak Kebaikan</span><span>V1</span></a>
+    <div class="sep"></div>
+    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Kids/"><span>🧸 Portal Kids</span><span>↗</span></a>
+    <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/"><span>🕌 Portal Induk</span><span>↗</span></a>
   </div>
-  <button id="amq-cart-btn" type="button" aria-expanded="false" onclick="var t=document.getElementById('amq-cart-tray');var o=t.classList.toggle('open');this.setAttribute('aria-expanded',o);">
-    <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:#D99216;"></span>
-    KASET GAME
-  </button>
 </div>
-<script>
-(function(){
-  var ctx = null;
-  var kind = "harp";
-  function playTap(){
-    try {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if(!AC) return;
-      if(!ctx) ctx = new AC();
-      if(ctx.state === 'suspended') ctx.resume();
-      var o = ctx.createOscillator();
-      var g = ctx.createGain();
-      var now = ctx.currentTime;
-      if(kind === 'wood'){ o.type='triangle'; o.frequency.setValueAtTime(520, now); o.frequency.exponentialRampToValueAtTime(240, now+0.045); }
-      else if(kind === 'synth'){ o.type='sine'; o.frequency.setValueAtTime(740, now); o.frequency.exponentialRampToValueAtTime(1120, now+0.055); }
-      else if(kind === 'paper'){ o.type='triangle'; o.frequency.setValueAtTime(340, now); o.frequency.exponentialRampToValueAtTime(180, now+0.04); }
-      else { o.type='sine'; o.frequency.setValueAtTime(587.3, now); o.frequency.exponentialRampToValueAtTime(880, now+0.07); }
-      g.gain.setValueAtTime(0.035, now);
-      g.gain.exponentialRampToValueAtTime(0.0008, now+0.075);
-      o.connect(g); g.connect(ctx.destination);
-      o.start(now); o.stop(now+0.08);
-    } catch(e){}
-  }
-  document.addEventListener('click', function(e){
-    if(e.target && e.target.closest && e.target.closest('button, .btn, .hud-btn, .dock-btn, .tp-btn, .nav-tab, .q-tab')){
-      playTap();
-    }
-  }, true);
-})();
-</script>
 
 </body>
 </html>
