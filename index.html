@@ -1323,6 +1323,17 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
 .sw-v1 .sp-sw-foot a { color: #5B2A5E; }
 
 </style>
+<style id="spv3-game-360">
+html, body { max-width: 100vw; }
+button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: manipulation; }
+#sp-arcade-dock { padding-bottom: env(safe-area-inset-bottom, 0px); }
+@media (max-width: 390px) {
+  .topbar { padding: 8px 10px !important; gap: 6px !important; }
+  .brand-title, .brand-name { font-size: 0.95rem !important; }
+  .hud-btn { padding: 5px 8px !important; font-size: 11px !important; }
+  #sp-arcade-fab { padding: 7px 10px !important; font-size: 11px !important; }
+}
+</style>
 </head>
 <body>
   <canvas id="confettiCanvas"></canvas>
