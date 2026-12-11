@@ -1116,188 +1116,8 @@
   <meta property="og:image:height" content="630" />
   <meta name="twitter:title" content="Game Jejak Kisah Kampung Al-Muttaqin (Seri 1)" />
   <meta name="twitter:description" content="Selesaikan 15 misi kebaikan bersama Al Qosam & Kak Zahra menjelajahi Kampung Al-Muttaqin." />
-
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <style id="wave3-tactile-arcade">
-  /* ==========================================================================
-     GELOMBANG 3 — "PLAY FIRST, READ LATER · TACTILE ARCADE SANCTUARY"
-     (SERI 01 · KISAH INTERAKTIF — Zero Gameplay Conflict, Instant Play-First Polish)
-     ========================================================================== */
-  button {
-    transition: transform 0.16s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease;
-  }
-  button:active {
-    transform: scale(0.95);
-  }
-
-  /* Instant 0.65s Play-First Arcade Splash (Click anywhere to skip immediately) */
-  #arcSplash {
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    background: radial-gradient(circle at 50% 40%, rgba(255,255,255,0.06), transparent 60%), #1A1412;
-    color: #FFFDF7;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 24px;
-    text-align: center;
-    cursor: pointer;
-    transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  #arcSplash.is-gone {
-    opacity: 0;
-    transform: scale(1.04);
-    pointer-events: none;
-  }
-  .arc-splash-bar {
-    width: 110px;
-    height: 4px;
-    border-radius: 99px;
-    background: rgba(255,255,255,0.16);
-    overflow: hidden;
-    margin-top: 6px;
-  }
-  .arc-splash-bar::after {
-    content: "";
-    display: block;
-    height: 100%;
-    background: #FB923C;
-    transform-origin: left;
-    animation: arcLoad 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-  }
-  @keyframes arcLoad { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-
-  /* Compact Collapsible Floating Arcade Hub (Bottom-Right Corner, Zero HUD Clash) */
-  #arcHubWrap {
-    position: fixed;
-    bottom: 14px;
-    right: 14px;
-    z-index: 99990;
-    font-family: 'Fredoka', system-ui, sans-serif;
-  }
-  #arcHubBtn {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 8px 13px;
-    border-radius: 999px;
-    background: rgba(10, 20, 24, 0.86);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1.5px solid #FB923C;
-    color: #FFFDF7;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    cursor: pointer;
-    box-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.65);
-  }
-  #arcHubBtn:hover {
-    background: #FB923C;
-    color: #081216;
-  }
-  #arcHubPanel {
-    position: absolute;
-    bottom: calc(100% + 10px);
-    right: 0;
-    width: 244px;
-    background: rgba(10, 18, 22, 0.94);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.18);
-    border-radius: 18px;
-    padding: 12px;
-    color: #FFFDF7;
-    box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.85);
-    display: none;
-    flex-direction: column;
-    gap: 6px;
-  }
-  #arcHubPanel.is-open { display: flex; }
-  .arc-panel-lbl {
-    font-family: 'Space Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.2em;
-    text-transform: uppercase;
-    color: #FB923C;
-    padding: 2px 4px 4px;
-  }
-  .arc-link {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 8px 10px;
-    border-radius: 10px;
-    font-size: 12.5px;
-    color: rgba(255, 253, 247, 0.88);
-    text-decoration: none;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid transparent;
-    cursor: pointer;
-    transition: all 0.18s ease;
-  }
-  .arc-link:hover {
-    background: rgba(255, 255, 255, 0.12);
-    border-color: #FB923C;
-  }
-  .arc-link.is-now {
-    background: #FB923C;
-    color: #081216;
-    font-weight: 700;
-  }
-  .arc-divider {
-    height: 1px;
-    background: rgba(255, 255, 255, 0.12);
-    margin: 4px 0;
-  }
-  .arc-safe-tag {
-    font-family: 'Space Mono', monospace;
-    font-size: 8.5px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: rgba(255, 253, 247, 0.52);
-    text-align: center;
-    padding-top: 4px;
-  }
-  </style>
-
 </head>
 <body>
-  <!-- WAVE 3 PLAY-FIRST ARCADE SANCTUARY LAYER -->
-  <div id="arcSplash" title="Ketuk untuk langsung main">
-    <p style="font-family:'Space Mono',monospace;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:#FB923C;">SERI 01 · KISAH INTERAKTIF</p>
-    <p style="font-family:'Fredoka',system-ui,sans-serif;font-size:clamp(1.9rem,5vw,3.1rem);font-weight:700;line-height:1.08;">Jejak Kebaikan Kampung</p>
-    <p style="font-family:'Fredoka',system-ui,sans-serif;font-size:0.95rem;opacity:0.82;">Kisah Pilihan & Adab Anak Al-Muttaqin</p>
-    <div class="arc-splash-bar"></div>
-  </div>
-
-  <div id="arcHubWrap">
-    <div id="arcHubPanel" role="dialog" aria-label="Menu Cepat 4 Game Al-Muttaqin">
-      <div class="arc-panel-lbl">AL-MUTTAQIN ARCADE · 4 GAME</div>
-      <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" class="arc-link"><span>04 · Heartopia 3D</span><span>↗</span></a>
-      <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" class="arc-link"><span>03 · 3D WebGL Hub</span><span>↗</span></a>
-      <a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" class="arc-link"><span>02 · Petualangan</span><span>↗</span></a>
-      <a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" class="arc-link is-now"><span>01 · Jejak Kisah</span><span>AKTIF</span></a>
-      <div class="arc-divider"></div>
-      <button type="button" id="arcFsBtn" class="arc-link" style="width:100%;font-family:inherit;">
-        <span>Layar Penuh (Fullscreen)</span><span>⛶</span>
-      </button>
-      <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="arc-link">
-        <span>← Portal Al-Muttaqin Kids</span><span>↗</span>
-      </a>
-      <a href="https://ahmadizzuddinalqosam.github.io/Al-Muttaqin-Family-Ecosystem/" class="arc-link">
-        <span>← Portal Induk Keluarga</span><span>↗</span>
-      </a>
-      <div class="arc-safe-tag">100% BEBAS IKLAN · AMAN UNTUK ANAK</div>
-    </div>
-    <button type="button" id="arcHubBtn" aria-expanded="false" aria-controls="arcHubPanel">
-      <span>🎮</span><span>ARCADE</span>
-    </button>
-  </div>
-
   <canvas id="confettiCanvas"></canvas>
   <div id="badgeToast" class="badge-toast">Lencana baru terbuka!</div>
 
@@ -2699,44 +2519,35 @@
    title="Kembali ke Portal Al Muttaqin Kids">← Portal Kids</a>
 
 
-  <!-- WAVE 3 ARCADE SANCTUARY ENGINE -->
+  <style id="v2-zero-noise-cartridge">
+    #cartWrap { position: fixed; bottom: 14px; right: 14px; z-index: 99990; font-family: system-ui, -apple-system, sans-serif; }
+    #cartBtn { padding: 8px 14px; background: rgba(9, 10, 13, 0.88); color: #F4F0E8; border: 1px solid #FB923C; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; }
+    #cartBtn:hover { background: #FB923C; color: #090A0D; }
+    #cartMenu { position: absolute; bottom: calc(100% + 8px); right: 0; width: 220px; background: rgba(9, 10, 13, 0.96); border: 1px solid rgba(255,255,255,0.16); padding: 10px; display: none; flex-direction: column; gap: 4px; }
+    #cartMenu.is-open { display: flex; }
+    .cart-item { display: flex; justify-content: space-between; padding: 8px 10px; font-size: 12px; color: #F4F0E8; text-decoration: none; border: 1px solid transparent; cursor: pointer; background: none; width: 100%; text-align: left; }
+    .cart-item:hover { border-color: #FB923C; }
+    .cart-item.is-now { background: #FB923C; color: #090A0D; font-weight: 700; }
+  </style>
+  <div id="cartWrap">
+    <div id="cartMenu">
+      <a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V4/" class="cart-item"><span>04 · Heartopia 3D</span><span>↗</span></a><a href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" class="cart-item"><span>03 · 3D WebGL Hub</span><span>↗</span></a><a href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" class="cart-item"><span>02 · Petualangan</span><span>↗</span></a><a href="https://ahmadizzuddinalqosam.github.io/Game-Jejak-Kisah-Kampung-Al-Muttaqin/" class="cart-item is-now"><span>01 · Jejak Kisah</span><span>●</span></a>
+      <button type="button" id="cartFs" class="cart-item"><span>Layar Penuh</span><span>⛶</span></button>
+      <a href="https://ahmadizzuddinalqosam.github.io/al-muttaqin-kids/" class="cart-item"><span>← Portal Kids</span><span>↗</span></a>
+    </div>
+    <button type="button" id="cartBtn">ARCADE</button>
+  </div>
   <script>
-    (function () {
-      const splash = document.getElementById('arcSplash');
-      if (splash) {
-        const dismiss = () => {
-          splash.classList.add('is-gone');
-          setTimeout(() => { if (splash.parentNode) splash.remove(); }, 520);
-        };
-        splash.addEventListener('click', dismiss, { once: true });
-        setTimeout(dismiss, 650);
+    (function(){
+      const b = document.getElementById('cartBtn'), m = document.getElementById('cartMenu'), fs = document.getElementById('cartFs');
+      if (b && m) {
+        b.addEventListener('click', (e) => { e.stopPropagation(); m.classList.toggle('is-open'); });
+        document.addEventListener('click', (e) => { if (!m.contains(e.target) && e.target !== b) m.classList.remove('is-open'); });
       }
-
-      const btn = document.getElementById('arcHubBtn');
-      const panel = document.getElementById('arcHubPanel');
-      const fsBtn = document.getElementById('arcFsBtn');
-      if (btn && panel) {
-        btn.addEventListener('click', (e) => {
-          e.stopPropagation();
-          const open = panel.classList.toggle('is-open');
-          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        });
-        document.addEventListener('click', (e) => {
-          if (!panel.contains(e.target) && e.target !== btn) {
-            panel.classList.remove('is-open');
-            btn.setAttribute('aria-expanded', 'false');
-          }
-        });
-      }
-      if (fsBtn) {
-        fsBtn.addEventListener('click', () => {
-          if (!document.fullscreenElement) {
-            document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(() => {});
-          } else {
-            document.exitFullscreen && document.exitFullscreen().catch(() => {});
-          }
-        });
-      }
+      if (fs) fs.addEventListener('click', () => {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(()=>{});
+        else document.exitFullscreen && document.exitFullscreen().catch(()=>{});
+      });
     })();
   </script>
 </body>
