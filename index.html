@@ -2,13 +2,14 @@
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; connect-src 'self' https://docs.google.com https://sheets.googleapis.com https://script.google.com https://script.googleusercontent.com https://api.aladhan.com https://ahmadizzuddinalqosam.github.io; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#185B43" />
   <meta name="description" content="Jejak Kebaikan Kampung — Kisah Al-Muttaqin V3 (Full 3D HD). Game edukasi ramah anak resmi Majelis Ta'lim Al Muttaqin dengan 37 aset 3D, Peta Kampung Interaktif, 4 Level Misi, Studio 28 Huruf Hijaiyah Kak Zahra, dan Piagam Juara Siap Cetak." />
   <title>Jejak Kebaikan Kampung — Kisah Al-Muttaqin (Seri Game #1)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Noto+Naskh+Arabic:wght@600;700&family=Nunito:wght@600;700;800;900&family=EB+Garamond:opsz,wght@9..144,600;9..144,700&family=Scheherazade+New:wght@600;700&display=swap" rel="stylesheet" />
 
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/png" href="assets/icon-512.png" />
@@ -63,7 +64,7 @@
       overflow-x: hidden;
     }
 
-    h1, h2, h3, .font-head { font-family: 'Fraunces', 'Nunito', sans-serif; }
+    h1, h2, h3, .font-head { font-family: 'EB Garamond', 'Nunito', sans-serif; }
 
     #confettiCanvas {
       position: fixed;
@@ -121,7 +122,7 @@
     }
 
     .brand-title {
-      font-family: 'Fraunces', sans-serif;
+      font-family: 'EB Garamond', sans-serif;
       font-weight: 800;
       font-size: 1.12rem;
       color: var(--green);
@@ -196,7 +197,7 @@
       border: 2px solid var(--border);
       background: #fff;
       color: var(--ink);
-      font-family: 'Fraunces', 'Nunito', sans-serif;
+      font-family: 'EB Garamond', 'Nunito', sans-serif;
       font-weight: 700;
       font-size: 0.9rem;
       padding: 8px 10px;
@@ -264,7 +265,7 @@
       padding: 0 18px;
       border-radius: var(--r-md);
       border: none;
-      font-family: 'Fraunces', 'Nunito', sans-serif;
+      font-family: 'EB Garamond', 'Nunito', sans-serif;
       font-weight: 700;
       font-size: 0.92rem;
       cursor: pointer;
@@ -793,7 +794,7 @@
       font-family: 'Noto Naskh Arabic', 'LPMQ Isep Misbah', 'Scheherazade New', serif;
       font-size: clamp(1.8rem, 4vw, 2.25rem);
       font-weight: 700;
-      line-height: 1.85;
+      line-height: 2.35;
       color: var(--green);
       direction: rtl;
       unicode-bidi: isolate;
@@ -868,7 +869,7 @@
     .board-giant {
       font-family: 'Noto Naskh Arabic', 'LPMQ Isep Misbah', 'Scheherazade New', serif;
       font-size: 5.6rem;
-      line-height: 1.3;
+      line-height: 2.35;
       direction: rtl;
       unicode-bidi: isolate;
       text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
@@ -891,7 +892,7 @@
     }
     .h-tile:hover { border-color: var(--green); transform: translateY(-2px); }
     .h-tile.on { border-color: #C95B7E; background: var(--pink-soft); }
-    .h-tile .ar { font-family: 'Noto Naskh Arabic', 'LPMQ Isep Misbah', 'Scheherazade New', serif; direction: rtl; unicode-bidi: isolate; font-size: 2rem; line-height: 1.3; color: var(--green); }
+    .h-tile .ar { font-family: 'Noto Naskh Arabic', 'LPMQ Isep Misbah', 'Scheherazade New', serif; direction: rtl; unicode-bidi: isolate; font-size: 2rem; line-height: 2.35; color: var(--green); }
     .h-tile .nm { font-size: 0.72rem; font-weight: 800; color: var(--muted); direction: ltr; }
 
     /* PIAGAM JUARA */
@@ -1108,7 +1109,7 @@
   padding: 8px 13px; transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 #sp-arcade-fab:active { transform: translateY(2px); }
-.sp-fab-dot { width: 8px; height: 8px; border-radius: 999px; display: inline-block; }
+.sp-fab-dot { width: 8px; height: 8px; border-radius: 6px; display: inline-block; }
 #sp-arcade-drawer {
   position: fixed; width: min(296px, calc(100vw - 24px));
   display: none; flex-direction: column; overflow: hidden;
@@ -1179,14 +1180,14 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
   background: #FFF4D6;
   color: #2D1B2E;
   border: 2.5px solid #F29F05;
-  border-radius: 999px;
+  border-radius: 6px;
   font-weight: 900;
 }
 .hud-btn {
   background: #4A1E4D;
   color: #FFF5EA;
   border: 2px solid rgba(255,245,234,0.38);
-  border-radius: 999px;
+  border-radius: 6px;
   font-weight: 800;
 }
 .hud-btn:hover { background: #F29F05; color: #2D1B2E; border-color: #2D1B2E; }
@@ -1197,7 +1198,7 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
   background: #FFFFFF;
   color: #5B2A5E;
   border: 2.5px solid #E5C2A3;
-  border-radius: 999px;
+  border-radius: 6px;
   box-shadow: 0 4px 0 #E5C2A3;
   font-size: 0.98rem;
   font-weight: 800;
@@ -1223,7 +1224,7 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
   background: #F29F05;
   color: #2D1B2E;
   border: 2px solid #2D1B2E;
-  border-radius: 999px;
+  border-radius: 6px;
   font-weight: 900;
 }
 .prog-fill { background: linear-gradient(90deg, #F29F05, #D94E67); }
@@ -1251,7 +1252,7 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
 /* Tactile Storybook Pill Buttons */
 .btn {
   border: 2.5px solid #2D1B2E;
-  border-radius: 999px;
+  border-radius: 6px;
   box-shadow: 0 4px 0 #2D1B2E;
   font-weight: 800;
 }
@@ -1283,7 +1284,7 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
 .sw-v1 #sp-arcade-fab {
   font-family: 'Baloo 2', sans-serif;
   background: #5B2A5E; color: #FFF5EA;
-  border: 2.5px solid #2D1B2E; border-radius: 999px;
+  border: 2.5px solid #2D1B2E; border-radius: 6px;
   box-shadow: 0 4px 0 #F29F05;
 }
 .sw-v1 .sp-fab-dot { background: #F29F05; }
@@ -1298,7 +1299,7 @@ h1, h2, h3, .brand-title, .sec-title, .hero-h1, .nav-tab, .btn {
 .sw-v1 .sp-sw-item.is-current { background: #FFF4D6; border-color: #F29F05; }
 .sw-v1 .sp-sw-now { background: #5B2A5E; color: #FFF5EA; }
 .sw-v1 .sp-sw-go { background: #D94E67; color: #FFFFFF; }
-.sw-v1 .sp-sw-foot { background: #FCE8D5; border-top: 2px solid #E8CDB6; }
+.sw-v1 .sp-sw-foot { background: #FCE8D5; box-shadow: inset 0 1px 0 rgba(128,128,128,0.16); }
 .sw-v1 .sp-sw-foot a { color: #5B2A5E; }
 body::after {
   content: "";
@@ -1725,7 +1726,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
         <img class="piagam-trophy" src="assets/ui-piala.jpg" alt="Piala Juara Kampung Al-Muttaqin" />
 
         <div style="font-weight:800; color:var(--muted);">Diberikan kepada Santri Hebat:</div>
-        <div id="piagamNameDisplay" style="font-family:'Fraunces',sans-serif; font-size:1.65rem; font-weight:800; color:var(--ink); margin:4px 0 6px;">Santri Al-Muttaqin</div>
+        <div id="piagamNameDisplay" style="font-family:'EB Garamond',sans-serif; font-size:1.65rem; font-weight:800; color:var(--ink); margin:4px 0 6px;">Santri Al-Muttaqin</div>
         <div class="no-print">
           <input id="piagamNameInput" class="name-input" type="text" maxlength="40" placeholder="Ketik nama anak di sini..." oninput="updateChildName(this.value)" />
         </div>
@@ -1761,15 +1762,15 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
       <div style="font-size:0.82rem;font-weight:800;color:#FCE8A6;margin-top:6px;">Serial Resmi Al Muttaqin Games (3 Game Rilis):</div>
       <div class="series-links">
         <span class="series-link active">Game 1: Jejak Kisah Kampung  (Aktif)</span>
-        <a class="series-link" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" target="_blank" rel="noopener">Game 2: Petualangan Kampung</a>
-        <a class="series-link" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" target="_blank" rel="noopener">Game 3: Full 3D Super Hub</a>
+        <a class="series-link" href="https://ahmadizzuddinalqosam.github.io/Game-al-muttaqin-kids-V2/" target="_blank" rel="noopener noreferrer">Game 2: Petualangan Kampung</a>
+        <a class="series-link" href="https://ahmadizzuddinalqosam.github.io/Game-Al-Muttaqin-Kids-V3/" target="_blank" rel="noopener noreferrer">Game 3: Full 3D Super Hub</a>
       </div>
       <div style="font-size:0.79rem; opacity:0.9; line-height:1.5;">
         Musholla Al-Muttaqin • Jl. H. Djairi No. 171, RT 05/RW 02, Rawa Buaya, Cengkareng, Jakarta Barat<br />
         Progres tersimpan otomatis &amp; mendukung mode offline (PWA) • Bebas Iklan &amp; Ramah Anak
       </div>
     
-<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
+<p class="amq-official-lock" style="font-size:12px;opacity:0.9;margin-top:6px;">Resmi: Majelis Ta'lim Al-Muttaqin · Musholla Al-Muttaqin · <a href="https://instagram.com/majelisalmuttaqin05" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">IG @majelisalmuttaqin05</a> · <a href="https://wa.me/6285171108518" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">WA 0851-7110-8518</a></p>
 </footer>
   </div>
 
@@ -2146,15 +2147,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
 
     function speakArabic(txt) {
       playTone('tap');
-      if ('speechSynthesis' in window) {
-        try {
-          window.speechSynthesis.cancel();
-          const u = new SpeechSynthesisUtterance(txt);
-          u.lang = 'ar-SA'; u.rate = 0.76;
-          window.speechSynthesis.speak(u);
-          return;
-        } catch (_) {}
-      }
+      /* Audio chimes aktif tanpa robot TTS */
       playTone('ok');
     }
     function speakHikmah() {
@@ -2709,15 +2702,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
     function speakHijaiyah() {
       playTone('tap');
       const it = HIJAIYAH[hState.idx];
-      if ('speechSynthesis' in window) {
-        try {
-          window.speechSynthesis.cancel();
-          const u = new SpeechSynthesisUtterance(hText(it));
-          u.lang = 'ar-SA'; u.rate = 0.78;
-          window.speechSynthesis.speak(u);
-          return;
-        } catch (_) {}
-      }
+      /* Audio chimes aktif tanpa robot TTS */
       playTone('ok');
     }
 
