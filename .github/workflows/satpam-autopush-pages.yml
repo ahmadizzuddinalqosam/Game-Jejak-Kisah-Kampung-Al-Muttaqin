@@ -1,1 +1,71 @@
+name: Satpam Auto-Push & Deploy GitHub Pages (Fail-Closed Rp0)
 
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+    branches: ["main", "master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  satpam_audit:
+    name: "Lapisan 2 — Satpam 7 Pagar Mutlak (Fail-Closed)"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Siapkan Node.js 20 (untuk node --check)
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Jalankan Satpam 7 Pagar Mutlak
+        run: |
+          python3 .github/scripts/satpam_autopush.py --root . --report satpam_report.json
+
+      - name: Unggah laporan audit bila gagal (jejak investigasi)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: satpam-failure-report
+          path: satpam_report.json
+          retention-days: 14
+
+  deploy_pages:
+    name: "Publikasikan ke GitHub Pages (Hanya Jika Satpam PASS)"
+    needs: satpam_audit
+    if: success() && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Unggah artefak situs publik (bersih dari .git & .github)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
