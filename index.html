@@ -1728,7 +1728,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
         <div style="font-weight:800; color:var(--muted);">Diberikan kepada Santri Hebat:</div>
         <div id="piagamNameDisplay" style="font-family:'EB Garamond',sans-serif; font-size:1.65rem; font-weight:800; color:var(--ink); margin:4px 0 6px;">Santri Al-Muttaqin</div>
         <div class="no-print">
-          <input id="piagamNameInput" class="name-input" type="text" maxlength="40" placeholder="Ketik nama anak di sini..." oninput="updateChildName(this.value)" />
+          <input id="piagamNameInput" aria-label="Nama anak untuk piagam" class="name-input" type="text" maxlength="40" placeholder="Ketik nama anak di sini..." oninput="updateChildName(this.value)" />
         </div>
 
         <div id="piagamRankMeta" style="font-size:0.86rem; font-weight:900; color:var(--green); margin-top:4px;">Peringkat: Kampung Perintis</div>
@@ -1814,7 +1814,7 @@ button, .btn, .hud-btn, .dock-btn, .tp-btn, .q-tab, .nav-tab { touch-action: man
       </p>
       <div style="background:var(--cream); padding:12px; border-radius:14px; text-align:center; margin-bottom:10px;">
         <div id="gateQ" style="font-size:1.25rem; font-weight:900; color:var(--green);">6 + 5 = ?</div>
-        <input id="gateAns" class="name-input" type="number" inputmode="numeric" placeholder="Jawaban angka" />
+        <input id="gateAns" aria-label="Jawaban angka verifikasi orang tua" class="name-input" type="number" inputmode="numeric" placeholder="Jawaban angka" />
       </div>
       <div id="gateErr" style="color:var(--danger); font-weight:800; font-size:0.84rem; margin-bottom:10px; display:none;">Jawaban belum tepat. Coba lagi.</div>
       <div style="display:flex; justify-content:flex-end; gap:8px;">
